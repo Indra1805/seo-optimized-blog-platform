@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SEO-Optimized Blog Platform
 
-## Getting Started
+A production-grade, SEO-first blog platform built using **Next.js App Router**, **Static Site Generation (SSG)**, and **Tailwind CSS**.
 
-First, run the development server:
+This project demonstrates real-world frontend architecture, performance optimization, and search engine optimization best practices.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- Static Site Generation (SSG)
+- Framer Motion
+- JSONPlaceholder (content API)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ✨ Features
 
-To learn more about Next.js, take a look at the following resources:
+- ⚡ Static Site Generation for all blog pages
+- 🔍 SEO-optimized metadata (titles, descriptions, canonical URLs)
+- 🗂️ Dynamic routing for blog posts
+- 📄 Pagination with crawlable URLs
+- 🧭 Breadcrumb navigation with structured data (JSON-LD)
+- 🗺️ Automatic sitemap.xml generation
+- 🤖 robots.txt for crawl control
+- 📱 Fully responsive, mobile-first UI
+- 🎞️ Subtle UI animations with Framer Motion
+- ❌ Proper 404 handling
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧠 SEO Highlights
 
-## Deploy on Vercel
+- Pre-rendered HTML delivered to search engines
+- Metadata generated at build time
+- Sitemap for fast indexing
+- Breadcrumb structured data for better SERP appearance
+- Clean URL structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Project Structure
+
+```txt
+app/
+├─ blog/
+│  ├─ page.tsx
+│  ├─ page/[page]/page.tsx
+│  └─ [id]/page.tsx
+├─ sitemap.ts
+├─ robots.ts
+├─ layout.tsx
+├─ page.tsx
+components/
+├─ BlogCard.tsx
+├─ Breadcrumbs.tsx
+├─ Pagination.tsx
+lib/
+├─ posts.ts
