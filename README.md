@@ -60,3 +60,26 @@ components/
 ├─ Pagination.tsx
 lib/
 ├─ posts.ts
+
+🛠️ Getting Started
+npm install
+npm run dev
+
+Open:
+http://localhost:3000
+
+📌 Use Cases
+Content-driven blogs
+Marketing websites
+Documentation platforms
+SEO-focused landing pages
+
+📈 Performance
+Optimized Core Web Vitals
+Minimal JavaScript footprint
+CDN-ready static output
+
+🧪 API Source
+This project uses:
+https://jsonplaceholder.typicode.com/posts
+
