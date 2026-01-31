@@ -1,19 +1,18 @@
 # SEO-Optimized Blog Platform
 
-A production-grade, SEO-first blog platform built using **Next.js App Router**, **Static Site Generation (SSG)**, and **Tailwind CSS**.
-
-This project demonstrates real-world frontend architecture, performance optimization, and search engine optimization best practices.
+A production-ready, SEO-first blog platform built using **Next.js App Router**, **Static Site Generation (SSG)**, and **Tailwind CSS**.  
+This project demonstrates real-world frontend architecture, performance optimization, and modern SEO best practices.
 
 ---
 
 ## 🚀 Tech Stack
 
-- Next.js (App Router)
-- TypeScript
-- Tailwind CSS
-- Static Site Generation (SSG)
-- Framer Motion
-- JSONPlaceholder (content API)
+- **Next.js** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **Static Site Generation (SSG)**
+- **Framer Motion**
+- **JSONPlaceholder API** (content source)
 
 ---
 
@@ -21,24 +20,24 @@ This project demonstrates real-world frontend architecture, performance optimiza
 
 - ⚡ Static Site Generation for all blog pages
 - 🔍 SEO-optimized metadata (titles, descriptions, canonical URLs)
-- 🗂️ Dynamic routing for blog posts
-- 📄 Pagination with crawlable URLs
 - 🧭 Breadcrumb navigation with structured data (JSON-LD)
 - 🗺️ Automatic sitemap.xml generation
-- 🤖 robots.txt for crawl control
+- 🤖 robots.txt for search engine crawl control
+- 📄 Dynamic routing for individual blog posts
+- 📚 Paginated blog listing with crawlable URLs
 - 📱 Fully responsive, mobile-first UI
-- 🎞️ Subtle UI animations with Framer Motion
-- ❌ Proper 404 handling
+- 🎞️ Subtle UI animations using Framer Motion
+- ❌ Proper 404 handling for invalid routes
 
 ---
 
 ## 🧠 SEO Highlights
 
 - Pre-rendered HTML delivered to search engines
-- Metadata generated at build time
-- Sitemap for fast indexing
-- Breadcrumb structured data for better SERP appearance
-- Clean URL structure
+- Metadata generated at build time using Next.js Metadata API
+- Canonical URLs to prevent duplicate content
+- Sitemap for fast and reliable indexing
+- Breadcrumb structured data for improved SERP appearance
 
 ---
 
@@ -47,39 +46,83 @@ This project demonstrates real-world frontend architecture, performance optimiza
 ```txt
 app/
 ├─ blog/
-│  ├─ page.tsx
-│  ├─ page/[page]/page.tsx
-│  └─ [id]/page.tsx
-├─ sitemap.ts
-├─ robots.ts
-├─ layout.tsx
-├─ page.tsx
+│  ├─ page.tsx                # Blog listing (page 1)
+│  ├─ page/[page]/page.tsx    # Paginated blog pages
+│  └─ [id]/page.tsx           # Individual blog post
+├─ sitemap.ts                 # Sitemap generation
+├─ robots.ts                  # robots.txt generation
+├─ layout.tsx                 # Root layout
+├─ page.tsx                   # Home page
 components/
 ├─ BlogCard.tsx
 ├─ Breadcrumbs.tsx
+├─ BreadcrumbSchema.tsx
 ├─ Pagination.tsx
+├─ Navbar.tsx
+├─ Footer.tsx
 lib/
-├─ posts.ts
+├─ posts.ts                   # Data fetching logic
+````
 
-🛠️ Getting Started
+---
+
+## 🛠️ Getting Started
+
+### Install dependencies
+
+```bash
 npm install
+```
+
+### Run development server
+
+```bash
 npm run dev
+```
 
-Open:
+Open in browser:
+
+```
 http://localhost:3000
+```
 
-📌 Use Cases
-Content-driven blogs
-Marketing websites
-Documentation platforms
-SEO-focused landing pages
+---
 
-📈 Performance
-Optimized Core Web Vitals
-Minimal JavaScript footprint
-CDN-ready static output
+## 🌍 Routes Overview
 
-🧪 API Source
-This project uses:
-https://jsonplaceholder.typicode.com/posts
+* `/` → Home page
+* `/blog` → Blog listing (page 1)
+* `/blog/page/2` → Paginated blog pages
+* `/blog/[id]` → Individual blog post
+* `/sitemap.xml` → SEO sitemap
+* `/robots.txt` → Crawl configuration
 
+---
+
+## 📈 Performance & Optimization
+
+* Minimal JavaScript footprint
+* CDN-ready static output
+* Optimized Core Web Vitals
+* No client-side data fetching for content
+
+---
+
+## 🧪 Content API
+
+This project uses **JSONPlaceholder** as a mock content source:
+
+* [https://jsonplaceholder.typicode.com/posts](https://jsonplaceholder.typicode.com/posts)
+
+---
+
+## 📌 Use Cases
+
+* Content-driven blogs
+* SEO-focused marketing sites
+* Documentation platforms
+* Portfolio projects demonstrating production architecture
+
+## Author
+
+Built and maintained by INDRA K N
